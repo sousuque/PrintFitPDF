@@ -4,7 +4,7 @@ PDF を印刷しやすく整える・冊子用に面付けする・印刷する�
 
 - デザインは Sousuqué スタイルガイドに沿う（色は `--bg --ink --mute --line --acc --ph --warn`、細字 300／太字 500、角は 0 か 999px、影なし）。
 - ライブラリは CDN から読み込む：pdf-lib 1.17.1（加工）、pdfjs-dist 4.10.38（サムネイルとプレビュー）。
-- 公開は GitHub Pages（main ブランチのルート）。独自ドメインは `CNAME` の printfitpdf.sousuque.com。
+- 公開は GitHub Pages（main ブランチのルート）。独自ドメインは `CNAME` の pfpdf.sousuque.com。
 
 ## GitHubへの反映ルール
 
